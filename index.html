@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly - Dictionary App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Wordly</h1>
+            <p class="tagline">Definitions · Pronunciation · Synonyms</p>
+        </header>
+
+        <form id="search-form" novalidate>
+            <div class="input-wrap">
+                <input
+                    type="text"
+                    id="word-input"
+                    class="search-input"
+                    placeholder="Search a word..."
+                    autocomplete="off"
+                    aria-label="Search for a word"
+                    required
+                >
+                <button type="submit" class="search-btn" aria-label="Submit word search">Search</button>
+            </div>
+        </form>
+
+        <hr>
+
+        <div id="output"></div>
+
+    </div>
+
+    <footer>
+        <p>Made by David &mdash; Wordly Dictionary App</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
